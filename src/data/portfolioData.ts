@@ -122,6 +122,15 @@ export interface GitHubRepo {
   topics: string[];
 }
 
+export interface AchievementItem {
+  id: string;
+  title: string;
+  category: string;
+  metric: string;
+  description: string;
+  url?: string;
+}
+
 export const portfolioData = {
   personal: {
     name: 'Gaurav Khaladkar',
@@ -591,6 +600,44 @@ export const portfolioData = {
         'Official Oracle certification validating core foundations in Agentic AI architectures, autonomous AI agents, multi-agent coordination frameworks, and intelligent workflow automation.'
     }
   ] as CertificationItem[],
+
+  achievements: [
+    {
+      id: 'cloud-engineer-promotion',
+      title: 'Promoted to Cloud Engineer',
+      category: 'Career Milestone • Matfly Solutions',
+      metric: '2+ Yrs Tenure',
+      description:
+        'Transitioned from Linux System Administrator (Aug 2024 – Jul 2025) into AWS Cloud Operations (Aug 2025 – Present), managing EC2, IAM, S3, VPC, CloudWatch, Terraform IaC, Docker, CI/CD, and Prometheus/Grafana.'
+    },
+    {
+      id: 'devsecops-13-stage',
+      title: '13-Stage Enterprise DevSecOps CI/CD',
+      category: 'Architecture Impact • AWS EKS',
+      metric: '0-Defect Gates',
+      description:
+        'Engineered automated Jenkins declarative & GitHub Actions pipelines integrating Maven tests, SonarQube quality gates, Trivy CVE scans, multi-stage Docker builds, Helm deployments, and Terraform AWS VPC/EKS.',
+      url: 'https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd'
+    },
+    {
+      id: 'serverless-finops-guard',
+      title: 'Automated AWS Serverless FinOps Guard',
+      category: 'Cloud Cost Optimization',
+      metric: 'Daily Cron Audit',
+      description:
+        'Built daily EventBridge + AWS Lambda (Python/Boto3) automation via Terraform to detect and safely purge orphaned EBS snapshots with least-privilege IAM roles and full CloudWatch logging.',
+      url: 'https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation'
+    },
+    {
+      id: 'github-open-source-badges',
+      title: '4 Official GitHub Profile Achievements',
+      category: 'Open Source • 22 Public Repos',
+      metric: '4 Badges Active',
+      description:
+        'Unlocked Pull Shark, Pair Extraordinaire, Quickdraw, and YOLO on @Gaurav-Khaladkar across 22 public CloudOps, DevOps, Linux automation, Agentic AI, and full-stack repositories.',
+      url: 'https://github.com/Gaurav-Khaladkar?tab=achievements'
+    }
+  ] as AchievementItem[],
 
   education: [
     {

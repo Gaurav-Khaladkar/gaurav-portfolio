@@ -155,6 +155,40 @@ export const GitHubActivity: React.FC = () => {
                 />
               ))}
             </div>
+
+            {/* Official Unlocked GitHub Profile Achievements */}
+            <div className="mt-5 pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-[11px] font-mono text-slate-400 uppercase tracking-wider mr-1">
+                  GitHub Achievements:
+                </span>
+                {[
+                  { name: 'Pull Shark', color: 'border-sky-500/40 bg-sky-950/50 text-sky-300' },
+                  { name: 'Pair Extraordinaire', color: 'border-purple-500/40 bg-purple-950/50 text-purple-300' },
+                  { name: 'Quickdraw', color: 'border-amber-500/40 bg-amber-950/50 text-amber-300' },
+                  { name: 'YOLO', color: 'border-emerald-500/40 bg-emerald-950/50 text-emerald-300' }
+                ].map((badge) => (
+                  <a
+                    key={badge.name}
+                    href="https://github.com/Gaurav-Khaladkar?tab=achievements"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`px-2.5 py-1 rounded-full border text-[11px] font-mono font-medium hover:brightness-125 transition-all ${badge.color}`}
+                  >
+                    ★ {badge.name}
+                  </a>
+                ))}
+              </div>
+              <a
+                href="https://github.com/Gaurav-Khaladkar?tab=achievements"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[11px] font-mono text-cyan-400 hover:underline flex items-center gap-1"
+              >
+                <span>View Achievements</span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
+            </div>
           </div>
         </div>
 
