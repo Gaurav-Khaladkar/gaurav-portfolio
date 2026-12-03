@@ -86,10 +86,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTerminal, onOpenResumeModal })
             </div>
           </div>
 
-          {/* Eyebrow Badge (Reference style: "Portfolio · 2026 · Dubai, UAE") */}
+          {/* Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-950/40 border border-purple-500/30 text-purple-300 text-xs font-mono mb-6 backdrop-blur-md shadow-lg shadow-purple-950/20">
             <span className="w-2 h-2 rounded-full bg-purple-400 animate-ping" />
-            <span>Portfolio · 2026 · Pune, Maharashtra, India</span>
+            <span>Cloud &amp; DevOps Portfolio · Pune, Maharashtra, India</span>
           </div>
 
           {/* Main Name with Reference-Style Serif Italic Accent */}
@@ -194,7 +194,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTerminal, onOpenResumeModal })
                 className="glass-panel glass-panel-hover p-4 sm:p-5 rounded-2xl border border-white/5 bg-[#0d1322]/70 relative overflow-hidden group"
               >
                 <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-purple-500/10 to-transparent rounded-bl-full pointer-events-none group-hover:from-purple-500/20 transition-colors" />
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold font-mono text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-100 to-purple-200 mb-1">
+                <div className="text-2xl sm:text-3xl font-bold font-mono text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-100 to-purple-200 mb-1 whitespace-nowrap">
                   {metric.value}
                 </div>
                 <div className="text-xs sm:text-sm font-semibold text-slate-200 tracking-tight">

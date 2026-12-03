@@ -141,25 +141,25 @@ export const Navbar: React.FC<NavbarProps> = ({
               <img src={portfolioData.personal.photoUrl} alt={portfolioData.personal.name} className="w-full h-full object-cover object-top" />
               <span className="absolute bottom-0 right-0 w-2 h-2 rounded-full bg-emerald-400 border border-[#070b14]" />
             </div>
-            <div className="flex flex-col">
+            <div className="flex flex-col whitespace-nowrap shrink-0">
               <span className="font-semibold text-sm tracking-tight text-slate-100 group-hover:text-purple-300 transition-colors">
                 {portfolioData.personal.name}
               </span>
               <span className="text-[10px] font-mono text-slate-400 dark:text-slate-400 tracking-wider">
-                Cloud & DevOps
+                Cloud &amp; DevOps
               </span>
             </div>
           </a>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 px-3 py-1.5 rounded-full glass-panel border border-white/5 bg-[#0d1322]/60">
+          <nav className="hidden lg:flex items-center gap-0.5 px-2.5 py-1.5 rounded-full glass-panel border border-white/5 bg-[#0d1322]/60 shrink-0">
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               return (
                 <button
                   key={link.id}
                   onClick={() => handleNavClick(link.href)}
-                  className={`px-3 py-1 text-xs font-medium rounded-full transition-all duration-200 cursor-pointer ${
+                  className={`px-2.5 py-1 text-xs font-medium rounded-full transition-all duration-200 cursor-pointer whitespace-nowrap ${
                     isActive
                       ? 'bg-purple-600/30 text-purple-200 border border-purple-500/40 shadow-[0_0_12px_rgba(139,92,246,0.25)]'
                       : 'text-slate-400 hover:text-slate-200 hover:bg-white/5'
@@ -174,10 +174,10 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Right Controls: Live Pune Clock + Tools + Resume CTA */}
           <div className="flex items-center gap-2 sm:gap-3">
             {/* Live Clock Badge (Direct inspiration from Reference Website's Dubai clock) */}
-            <div className="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/60 border border-slate-800 text-[11px] font-mono text-slate-300">
-              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse" />
+            <div className="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900/60 border border-slate-800 text-[11px] font-mono text-slate-300 whitespace-nowrap shrink-0">
+              <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse shrink-0" />
               <span className="text-slate-400">Pune —</span>
-              <span className="text-cyan-300 font-semibold">{puneTime || 'IST'}</span>
+              <span className="text-cyan-300 font-semibold tabular-nums">{puneTime || 'IST'}</span>
             </div>
 
             {/* Command Palette Trigger (Cmd+K) */}

@@ -490,7 +490,7 @@ export const portfolioData = {
       },
       githubUrl: 'https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform',
       demoUrl: '#',
-      videoId: 'dQw4w9WgXcQ',
+      videoId: 'terravoyage-demo',
       videoTitle: 'TerraVoyage Multi-Service Containerized Booking Architecture',
       image: './projects/terravoyage.svg'
     },
@@ -566,7 +566,7 @@ export const portfolioData = {
       project: 'TerraVoyage Platform',
       description:
         'Full walkthrough of the multi-service architecture containerized with Docker Compose, featuring Spring Boot 3 API, Python FastAPI service, JWT security, and PostgreSQL.',
-      youtubeId: 'dQw4w9WgXcQ',
+      youtubeId: 'terravoyage-demo',
       duration: '3:45',
       thumbnail: './projects/terravoyage.svg',
       tags: ['Spring Boot 3', 'Docker Compose', 'React 19', 'FastAPI', 'JWT']
