@@ -49,6 +49,17 @@ export const ArchitectureModal: React.FC<ArchitectureModalProps> = ({ project, o
 
         {/* Modal Body */}
         <div className="p-6 overflow-y-auto space-y-6">
+          {/* Graphical SVG Blueprint */}
+          {project.image && (
+            <div className="rounded-xl overflow-hidden border border-purple-500/30 bg-[#040812] shadow-lg">
+              <img
+                src={project.image}
+                alt={`${project.title} architecture diagram`}
+                className="w-full h-auto object-contain"
+              />
+            </div>
+          )}
+
           {/* Architecture Flow Description */}
           <div className="p-4 rounded-xl bg-purple-950/20 border border-purple-500/30">
             <h4 className="text-xs font-mono uppercase tracking-wider text-purple-300 mb-1.5">

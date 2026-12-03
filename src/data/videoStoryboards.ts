@@ -291,5 +291,94 @@ export const videoStoryboards: Record<string, ProjectVideoStoryboard> = {
         activeNodes: ['React 19 Frontend', 'Docker Compose', 'PostgreSQL Database']
       }
     ]
+  },
+
+  'video-4': {
+    id: 'video-4',
+    projectTitle: 'CloudOps AI Agent — Autonomous SRE Platform',
+    tagline: 'Multi-Agent Incident RCA with AWS CloudWatch, Linux Diagnostics & RAG',
+    totalDuration: 80,
+    scenes: [
+      {
+        id: 1,
+        title: 'Phase 1: CloudWatch & Linux Telemetry Ingestion',
+        duration: 20,
+        narration:
+          'CloudOps AI Agent continuously monitors AWS CloudWatch alarms and Linux host telemetry, triggering multi-agent root-cause diagnostics on anomalous latency or resource spikes.',
+        badge: 'Telemetry & Detection',
+        terminalLogs: [
+          '[ALERT] AWS CloudWatch Alarm: HighCPUUtilization on ec2-prod-api-01 (94.2%)',
+          '[LINUX] Collecting systemd journalctl & top/vmstat diagnostics...',
+          '[AGENT] Routing telemetry snapshot to Gemini Multi-Agent Orchestrator',
+          '[OK] Incident INC-2026-409 initialized with full host context.'
+        ],
+        metrics: [
+          { label: 'Telemetry Source', value: 'CloudWatch + Linux', color: 'text-amber-400' },
+          { label: 'Detection Time', value: '< 2.4 sec', color: 'text-cyan-400' },
+          { label: 'Status', value: 'Triaging', color: 'text-purple-400' }
+        ],
+        activeNodes: ['AWS CloudWatch & Linux', 'Agentic AI Core (Gemini)']
+      },
+      {
+        id: 2,
+        title: 'Phase 2: ChromaDB RAG Runbook Grounding',
+        duration: 20,
+        narration:
+          'The diagnostic agent queries ChromaDB vector storage to retrieve verified SRE SOPs and historical remediation runbooks before proposing corrective actions.',
+        badge: 'RAG Knowledge Retrieval',
+        terminalLogs: [
+          '[RAG] Querying ChromaDB collection: "sre_runbooks_prod"',
+          '[RAG] Matched SOP-104: JVM Heap & Connection Pool Saturation Mitigation (score: 0.94)',
+          '[ANALYSIS] Root cause: Thread pool exhaustion following burst traffic spike',
+          '[PLAN] Proposed safe remediation: Scale ASG/EKS replicas + restart stale worker.'
+        ],
+        metrics: [
+          { label: 'RAG Match', value: '0.94 Confidence', color: 'text-emerald-400' },
+          { label: 'Grounded SOP', value: 'SOP-104 Verified', color: 'text-cyan-400' },
+          { label: 'RCA Accuracy', value: 'Deterministic', color: 'text-purple-400' }
+        ],
+        activeNodes: ['Agentic AI Core (Gemini)', 'ChromaDB RAG Engine']
+      },
+      {
+        id: 3,
+        title: 'Phase 3: HITL Safety Gate & Blast-Radius Check',
+        duration: 20,
+        narration:
+          'Before modifying any production AWS or Terraform state, the platform enforces an explicit Human-in-the-Loop blast-radius approval gate.',
+        badge: 'Human-in-the-Loop Gate',
+        terminalLogs: [
+          '[GUARDRAIL] Evaluating blast radius for production environment...',
+          '[HITL] Remediation diff generated: scale replicas 3 -> 5 (reversible)',
+          '[APPROVAL] SRE Operator approved action via CloudOps Console',
+          '[AUDIT] Signed approval token logged to immutable audit trail.'
+        ],
+        metrics: [
+          { label: 'Safety Check', value: 'HITL Approved', color: 'text-emerald-400' },
+          { label: 'Blast Radius', value: 'Scoped & Reversible', color: 'text-cyan-400' },
+          { label: 'Compliance', value: '100% Audited', color: 'text-purple-400' }
+        ],
+        activeNodes: ['HITL Safety Gate', 'Terraform & Cloud APIs']
+      },
+      {
+        id: 4,
+        title: 'Phase 4: Controlled Remediation & SLA Verification',
+        duration: 20,
+        narration:
+          'Terraform and cloud workflows execute the approved remediation, verifying Prometheus and CloudWatch health probes return to nominal 99.9% SLA baselines.',
+        badge: 'Verified Recovery',
+        terminalLogs: [
+          '[EXEC] Applying Terraform / AWS scaling adjustment...',
+          '[PROBE] CPU utilization normalized: 94.2% -> 31.8%',
+          '[PROMETHEUS] /actuator/health returning HTTP 200 OK across all nodes',
+          '[RESOLVED] Incident INC-2026-409 closed safely with post-mortem exported.'
+        ],
+        metrics: [
+          { label: 'CPU Post-Fix', value: '31.8% (Nominal)', color: 'text-emerald-400' },
+          { label: 'SLA Impact', value: '99.9% Preserved', color: 'text-cyan-400' },
+          { label: 'Post-Mortem', value: 'Auto-Generated', color: 'text-purple-400' }
+        ],
+        activeNodes: ['AWS CloudWatch & Linux', 'Terraform & Cloud APIs']
+      }
+    ]
   }
 };

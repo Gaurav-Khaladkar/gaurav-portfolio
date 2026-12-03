@@ -13,6 +13,11 @@ export const VideoModal: React.FC<VideoModalProps> = ({ video, onClose }) => {
 
   if (!video) return null;
 
+  const hasYoutubeStream =
+    Boolean(video.youtubeId) &&
+    video.youtubeId !== 'dQw4w9WgXcQ' &&
+    !video.youtubeId.endsWith('-demo');
+
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/90 backdrop-blur-lg animate-in fade-in duration-200">
       <div className="relative w-full max-w-5xl glass-panel rounded-2xl border border-purple-500/40 bg-[#0d1322] shadow-[0_0_60px_rgba(139,92,246,0.35)] overflow-hidden flex flex-col">
@@ -32,32 +37,34 @@ export const VideoModal: React.FC<VideoModalProps> = ({ video, onClose }) => {
 
           <div className="flex items-center gap-2">
             {/* Mode Switcher: Animated Walkthrough vs YouTube */}
-            <div className="flex items-center p-1 rounded-xl bg-slate-950/80 border border-slate-800 text-xs font-mono">
-              <button
-                onClick={() => setPlayerMode('animated')}
-                className={`flex items-center gap-1.5 px-3 py-1 rounded-lg transition-colors cursor-pointer ${
-                  playerMode === 'animated'
-                    ? 'bg-purple-600/40 text-purple-200 border border-purple-500/40'
-                    : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
-                <span className="hidden sm:inline">Animated Simulation</span>
-                <span className="sm:hidden">Animated</span>
-              </button>
-              <button
-                onClick={() => setPlayerMode('youtube')}
-                className={`flex items-center gap-1.5 px-3 py-1 rounded-lg transition-colors cursor-pointer ${
-                  playerMode === 'youtube'
-                    ? 'bg-red-600/30 text-red-200 border border-red-500/40'
-                    : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                <VideoIcon className="w-3.5 h-3.5 text-red-400" />
-                <span className="hidden sm:inline">YouTube Stream</span>
-                <span className="sm:hidden">YouTube</span>
-              </button>
-            </div>
+            {hasYoutubeStream && (
+              <div className="flex items-center p-1 rounded-xl bg-slate-950/80 border border-slate-800 text-xs font-mono">
+                <button
+                  onClick={() => setPlayerMode('animated')}
+                  className={`flex items-center gap-1.5 px-3 py-1 rounded-lg transition-colors cursor-pointer ${
+                    playerMode === 'animated'
+                      ? 'bg-purple-600/40 text-purple-200 border border-purple-500/40'
+                      : 'text-slate-400 hover:text-white'
+                  }`}
+                >
+                  <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
+                  <span className="hidden sm:inline">Animated Simulation</span>
+                  <span className="sm:hidden">Animated</span>
+                </button>
+                <button
+                  onClick={() => setPlayerMode('youtube')}
+                  className={`flex items-center gap-1.5 px-3 py-1 rounded-lg transition-colors cursor-pointer ${
+                    playerMode === 'youtube'
+                      ? 'bg-red-600/30 text-red-200 border border-red-500/40'
+                      : 'text-slate-400 hover:text-white'
+                  }`}
+                >
+                  <VideoIcon className="w-3.5 h-3.5 text-red-400" />
+                  <span className="hidden sm:inline">YouTube Stream</span>
+                  <span className="sm:hidden">YouTube</span>
+                </button>
+              </div>
+            )}
 
             <button
               onClick={onClose}
@@ -71,7 +78,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({ video, onClose }) => {
 
         {/* Video Player Display Container */}
         <div className="relative w-full bg-black">
-          {playerMode === 'animated' ? (
+          {playerMode === 'animated' || !hasYoutubeStream ? (
             <ProjectAnimatedVideoPlayer
               videoId={video.id}
               projectTitle={video.project}
@@ -109,15 +116,27 @@ export const VideoModal: React.FC<VideoModalProps> = ({ video, onClose }) => {
 
             <div className="flex items-center gap-3 text-xs font-mono text-slate-400">
               <span>Duration: {video.duration}</span>
-              <a
-                href={`https://www.youtube.com/watch?v=${video.youtubeId}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1 text-cyan-400 hover:text-cyan-300 hover:underline"
-              >
-                <span>External Link</span>
-                <ExternalLink className="w-3 h-3" />
-              </a>
+              {hasYoutubeStream ? (
+                <a
+                  href={`https://www.youtube.com/watch?v=${video.youtubeId}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1 text-cyan-400 hover:text-cyan-300 hover:underline"
+                >
+                  <span>External Link</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              ) : (
+                <a
+                  href="https://github.com/Gaurav-Khaladkar?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1 text-cyan-400 hover:text-cyan-300 hover:underline"
+                >
+                  <span>Explore GitHub Repos</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              )}
             </div>
           </div>
         </div>

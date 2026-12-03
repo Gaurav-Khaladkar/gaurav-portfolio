@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="AWS Cost Optimization FinOps Serverless Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a16"/>
+      <stop offset="55%" stop-color="#0e1629"/>
+      <stop offset="100%" stop-color="#03060f"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FF9900" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)" rx="16"/>
+  <rect width="800" height="450" fill="url(#grid)" rx="16"/>
+  <rect x="1.5" y="1.5" width="797" height="447" rx="15" fill="none" stroke="#FF9900" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="380" height="32" rx="8" fill="#1c1406" stroke="#FF9900" stroke-opacity="0.5"/>
+  <circle cx="44" cy="40" r="4" fill="#FF9900"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.7s" repeatCount="indefinite"/></circle>
+  <text x="58" y="45" font-family="monospace" font-size="12.5" font-weight="bold" fill="#FEF3C7">AWS Cost Optimization Automation</text>
+  <text x="772" y="45" font-family="monospace" font-size="11.5" fill="#FBBF24" text-anchor="end">SERVERLESS FINOPS • TERRAFORM IAC</text>
+
+  <!-- Main Flow Paths -->
+  <g stroke="#FF9900" stroke-width="2" stroke-dasharray="5 5" opacity="0.55" fill="none">
+    <path d="M 200,165 L 265,165"/>
+    <path d="M 485,165 L 550,165"/>
+    <path d="M 375,235 L 375,280"/>
+    <path d="M 655,235 L 655,280"/>
+  </g>
+  <circle r="4.5" fill="#FF9900" filter="url(#glow)"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 200,165 L 550,165"/></circle>
+  <circle r="4" fill="#10B981" filter="url(#glow)"><animateMotion dur="2s" repeatCount="indefinite" path="M 375,235 L 375,280"/></circle>
+
+  <!-- Node 1: EventBridge -->
+  <g transform="translate(30, 96)">
+    <rect width="170" height="138" rx="12" fill="#0d1323" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#38BDF8" font-weight="bold">01. SCHEDULE</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="15" fill="#F8FAFC" font-weight="bold">EventBridge</text>
+    <text x="16" y="82" font-family="monospace" font-size="11" fill="#94A3B8">Daily Cron Trigger</text>
+    <text x="16" y="102" font-family="monospace" font-size="11" fill="#5EEAD4">Zero Idle Compute</text>
+    <text x="16" y="122" font-family="monospace" font-size="10.5" fill="#BAE6FD">Terraform Managed</text>
+  </g>
+
+  <!-- Node 2: AWS Lambda -->
+  <g transform="translate(265, 96)">
+    <rect width="220" height="138" rx="12" fill="#121626" stroke="#FF9900" stroke-opacity="0.7" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#FF9900" font-weight="bold">02. SERVERLESS ENGINE</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="15" fill="#F8FAFC" font-weight="bold">AWS Lambda (Boto3)</text>
+    <text x="16" y="82" font-family="monospace" font-size="11" fill="#CBD5E1">Python Cross-Check:</text>
+    <text x="16" y="102" font-family="monospace" font-size="11" fill="#FBBF24">Volumes + EC2 State</text>
+    <text x="16" y="122" font-family="monospace" font-size="10.5" fill="#34D399">Safe Orphan Detection</text>
+  </g>
+
+  <!-- Node 3: EBS Snapshot Remediation -->
+  <g transform="translate(550, 96)">
+    <rect width="220" height="138" rx="12" fill="#0d1323" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#10B981" font-weight="bold">03. REMEDIATION</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="15" fill="#F8FAFC" font-weight="bold">Orphan EBS Purge</text>
+    <text x="16" y="82" font-family="monospace" font-size="11" fill="#94A3B8">Deletes Unused Only</text>
+    <text x="16" y="102" font-family="monospace" font-size="11" fill="#34D399">Protects Active Disks</text>
+    <text x="16" y="122" font-family="monospace" font-size="10.5" fill="#A7F3D0">Direct AWS Cost Cut</text>
+  </g>
+
+  <!-- Bottom Governance & Audit Cards -->
+  <g transform="translate(30, 280)">
+    <rect width="220" height="110" rx="12" fill="#0b1120" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#C084FC" font-weight="bold">TERRAFORM IAC</text>
+    <text x="16" y="54" font-family="sans-serif" font-size="13.5" fill="#F8FAFC" font-weight="bold">Reproducible Provision</text>
+    <text x="16" y="78" font-family="monospace" font-size="10.5" fill="#94A3B8">Lambda + EventBridge + IAM</text>
+  </g>
+
+  <g transform="translate(265, 280)">
+    <rect width="220" height="110" rx="12" fill="#0b1120" stroke="#F43F5E" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#FB7185" font-weight="bold">LEAST-PRIVILEGE IAM</text>
+    <text x="16" y="54" font-family="sans-serif" font-size="13.5" fill="#F8FAFC" font-weight="bold">Granular Permissions</text>
+    <text x="16" y="78" font-family="monospace" font-size="10.5" fill="#94A3B8">Scoped EC2 Snapshot Policy</text>
+  </g>
+
+  <g transform="translate(550, 280)">
+    <rect width="220" height="110" rx="12" fill="#0b1120" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#38BDF8" font-weight="bold">AWS CLOUDWATCH</text>
+    <text x="16" y="54" font-family="sans-serif" font-size="13.5" fill="#F8FAFC" font-weight="bold">Full Action Audit Trail</text>
+    <text x="16" y="78" font-family="monospace" font-size="10.5" fill="#94A3B8">Logs Every Cleanup Action</text>
+  </g>
+
+  <text x="30" y="426" font-family="monospace" font-size="11" fill="#64748B">github.com/Gaurav-Khaladkar/aws-cost-optimization-automation</text>
+  <text x="770" y="426" font-family="monospace" font-size="11" fill="#FF9900" text-anchor="end">LAMBDA • PYTHON/BOTO3 • EVENTBRIDGE</text>
+</svg>

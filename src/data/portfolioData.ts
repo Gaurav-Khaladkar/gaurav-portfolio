@@ -42,7 +42,15 @@ export interface ExperienceItem {
 export interface SkillItem {
   name: string;
   icon: string;
-  category: 'Cloud' | 'Infrastructure as Code' | 'CI/CD' | 'Containers & Orchestration' | 'Monitoring & Observability' | 'Linux & Networking' | 'Programming & Scripting';
+  category:
+    | 'Cloud'
+    | 'Infrastructure as Code'
+    | 'CI/CD'
+    | 'Containers & Orchestration'
+    | 'Monitoring & Observability'
+    | 'Linux & Networking'
+    | 'Programming & Scripting'
+    | 'Professional Skills';
   level: 'Core Production' | 'Advanced' | 'Working Knowledge';
   highlight?: boolean;
   description?: string;
@@ -53,7 +61,7 @@ export interface ProjectItem {
   title: string;
   tagline: string;
   description: string;
-  category: 'DevOps & CI/CD' | 'Cloud & FinOps' | 'Full-Stack & Cloud';
+  category: 'DevOps & CI/CD' | 'Cloud & FinOps' | 'Full-Stack & Cloud' | 'Agentic AI & CloudOps';
   featured: boolean;
   technologies: string[];
   keyFeatures: string[];
@@ -133,7 +141,7 @@ export const portfolioData = {
     status: 'Cloud Engineer @ Matfly Solutions · Open to Opportunities',
     avatarSeed: 'gaurav-devops-avatar',
     photoUrl: './images/gaurav-khaladkar.jpg',
-    resumeUrl: '/resume/Gaurav_Khaladkar_Resume.pdf',
+    resumeUrl: './resume/Gaurav_Khaladkar_Resume.pdf',
     social: {
       github: 'https://github.com/Gaurav-Khaladkar',
       linkedin: 'https://www.linkedin.com/in/gaurav-khaladkar',
@@ -334,7 +342,13 @@ export const portfolioData = {
     { name: 'Java (Java 17)', icon: 'Code2', category: 'Programming & Scripting', level: 'Core Production', highlight: true, description: 'Object-oriented backend services & Spring Boot microservices' },
     { name: 'Spring Boot', icon: 'Server', category: 'Programming & Scripting', level: 'Core Production', description: 'REST APIs, Spring Security with JWT & Swagger documentation' },
     { name: 'JavaScript', icon: 'FileJson', category: 'Programming & Scripting', level: 'Advanced', description: 'Modern frontend development & async API consumption' },
-    { name: 'REST APIs & Git', icon: 'Share2', category: 'Programming & Scripting', level: 'Core Production', description: 'HTTP/HTTPS endpoints, Git version control & PR workflows' }
+    { name: 'REST APIs & Git', icon: 'Share2', category: 'Programming & Scripting', level: 'Core Production', description: 'HTTP/HTTPS endpoints, Git version control & PR workflows' },
+
+    // Professional Skills
+    { name: 'Communication & Teamwork', icon: 'Share2', category: 'Professional Skills', level: 'Core Production', description: 'Cross-functional Agile collaboration & L2/L3 team coordination' },
+    { name: 'Problem Solving & RCA', icon: 'Wrench', category: 'Professional Skills', level: 'Core Production', highlight: true, description: 'First-level incident diagnostics, root-cause isolation & resolution' },
+    { name: 'Runbooks & Documentation', icon: 'FileCode2', category: 'Professional Skills', level: 'Core Production', description: 'SOPs, ITIL change management, data flows & configuration specs' },
+    { name: 'Adaptability', icon: 'Sparkles', category: 'Professional Skills', level: 'Core Production', description: 'Transitioned from software dev & Linux admin into AWS CloudOps' }
   ] as SkillItem[],
 
   projects: [
@@ -380,11 +394,11 @@ export const portfolioData = {
         flowDescription:
           'Developer Push -> Jenkins Declarative Pipeline -> Maven Test & SonarQube Quality Gate -> Trivy CVE Scan -> Multi-Stage Docker Build -> Helm Deployment to AWS EKS -> Prometheus Telemetry Scraping'
       },
-      githubUrl: 'https://github.com/Gaurav-Khaladkar',
+      githubUrl: 'https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd',
       demoUrl: '#',
       videoId: 'f79kG4B030g',
       videoTitle: 'Java DevOps Enterprise CI/CD Pipeline & EKS Walkthrough',
-      image: '/projects/sentinelops.svg'
+      image: './projects/java-devops-cicd.svg'
     },
     {
       id: 'aws-cost-optimization',
@@ -422,11 +436,11 @@ export const portfolioData = {
         flowDescription:
           'EventBridge Cron Trigger -> Lambda Execution (Python/Boto3) -> EBS Volume State Inspection -> Orphaned Snapshot Deletion -> CloudWatch Audit Logging & FinOps Telemetry'
       },
-      githubUrl: 'https://github.com/Gaurav-Khaladkar',
+      githubUrl: 'https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation',
       demoUrl: '#',
       videoId: '07vQdZ7z2sE',
       videoTitle: 'AWS Serverless FinOps Snapshot Automation Demo',
-      image: '/projects/bim.svg'
+      image: './projects/aws-finops.svg'
     },
     {
       id: 'terravoyage-platform',
@@ -465,11 +479,52 @@ export const portfolioData = {
         flowDescription:
           'React 19 Client -> JWT Authentication -> Spring Boot 3 API -> Python FastAPI Worker -> PostgreSQL Database (All orchestrated via Docker Compose)'
       },
-      githubUrl: 'https://github.com/Gaurav-Khaladkar',
+      githubUrl: 'https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform',
       demoUrl: '#',
       videoId: 'dQw4w9WgXcQ',
       videoTitle: 'TerraVoyage Multi-Service Containerized Booking Architecture',
-      image: '/projects/android-holiday.svg'
+      image: './projects/terravoyage.svg'
+    },
+    {
+      id: 'cloudops-ai-agent',
+      title: 'CloudOps AI Agent — Autonomous SRE Platform',
+      tagline: 'Multi-agent incident investigation & HITL-gated remediation powered by Gemini & AWS',
+      description:
+        'Intelligent multi-agent cloud operations platform integrating AWS CloudWatch, Linux diagnostics, Google Cloud Workflows, and ChromaDB RAG for AI-assisted root-cause analysis and Human-in-the-Loop (HITL) controlled infrastructure remediation.',
+      category: 'Agentic AI & CloudOps',
+      featured: true,
+      technologies: [
+        'Python',
+        'FastAPI',
+        'Google Gemini',
+        'AWS CloudWatch',
+        'Linux Diagnostics',
+        'Terraform',
+        'ChromaDB RAG',
+        'Agentic AI'
+      ],
+      keyFeatures: [
+        'Multi-Agent SRE Diagnostics: Correlates AWS CloudWatch metrics, alarms, and Linux host logs automatically.',
+        'ChromaDB RAG Grounding: Grounds incident recommendations against verified operational runbooks and SOPs.',
+        'HITL Blast-Radius Gates: Enforces explicit human confirmation before any state-changing remediation.',
+        'Dual-Cloud & IaC Ready: Orchestrated with FastAPI, Terraform modules, and automated SRE verification tests.'
+      ],
+      architecture: {
+        nodes: [
+          { id: '1', label: 'AWS CloudWatch & Linux', role: 'Ingests alarms, EC2 metrics & Linux system diagnostics', icon: 'Activity' },
+          { id: '2', label: 'Agentic AI Core (Gemini)', role: 'Autonomous triage, hypothesis generation & log synthesis', icon: 'Brain' },
+          { id: '3', label: 'ChromaDB RAG Engine', role: 'Retrieves grounded SOPs & historical remediation runbooks', icon: 'Database' },
+          { id: '4', label: 'HITL Safety Gate', role: 'Deterministic blast-radius approval before execution', icon: 'ShieldAlert' },
+          { id: '5', label: 'Terraform & Cloud APIs', role: 'Executes audited, reversible infrastructure remediation', icon: 'Server' }
+        ],
+        flowDescription:
+          'CloudWatch / Linux Alert -> Multi-Agent Triage (Gemini + RAG) -> Root-Cause Report -> HITL Safety Gate -> Controlled Remediation'
+      },
+      githubUrl: 'https://github.com/Gaurav-Khaladkar/CloudOps-AI-Agent',
+      demoUrl: '#',
+      videoId: 'cloudops-ai-demo',
+      videoTitle: 'CloudOps AI Agent — Autonomous Incident RCA & HITL Remediation',
+      image: './projects/cloudops-ai.svg'
     }
   ] as ProjectItem[],
 
@@ -482,7 +537,7 @@ export const portfolioData = {
         'Technical walkthrough demonstrating the Jenkins declarative pipeline, automated Maven test execution, SonarQube quality gate validation, Trivy CVE scanning, and Helm deployment to Amazon EKS.',
       youtubeId: 'f79kG4B030g',
       duration: '4:30',
-      thumbnail: 'https://images.unsplash.com/photo-1618401471353-b98aedd04e11?auto=format&fit=crop&w=800&q=80',
+      thumbnail: './projects/java-devops-cicd.svg',
       tags: ['Jenkins', 'Kubernetes', 'SonarQube', 'Terraform', 'AWS EKS']
     },
     {
@@ -493,7 +548,7 @@ export const portfolioData = {
         'Demonstration of the serverless Python Lambda function automated via EventBridge, showing the detection and deletion of orphaned EBS snapshots with CloudWatch audit logging.',
       youtubeId: '07vQdZ7z2sE',
       duration: '3:50',
-      thumbnail: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+      thumbnail: './projects/aws-finops.svg',
       tags: ['AWS Lambda', 'Python', 'Boto3', 'EventBridge', 'FinOps']
     },
     {
@@ -504,8 +559,19 @@ export const portfolioData = {
         'Full walkthrough of the multi-service architecture containerized with Docker Compose, featuring Spring Boot 3 API, Python FastAPI service, JWT security, and PostgreSQL.',
       youtubeId: 'dQw4w9WgXcQ',
       duration: '3:45',
-      thumbnail: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
+      thumbnail: './projects/terravoyage.svg',
       tags: ['Spring Boot 3', 'Docker Compose', 'React 19', 'FastAPI', 'JWT']
+    },
+    {
+      id: 'video-4',
+      title: 'CloudOps AI Agent — Autonomous SRE & HITL Remediation',
+      project: 'CloudOps AI Agent — Autonomous SRE Platform',
+      description:
+        'End-to-end simulation of CloudOps AI Agent correlating AWS CloudWatch & Linux diagnostics with Gemini + ChromaDB RAG and executing HITL-gated remediation.',
+      youtubeId: 'cloudops-ai-demo',
+      duration: '3:20',
+      thumbnail: './projects/cloudops-ai.svg',
+      tags: ['Agentic AI', 'AWS CloudWatch', 'Gemini', 'ChromaDB', 'Terraform']
     }
   ] as VideoDemoItem[],
 
@@ -571,38 +637,65 @@ export const portfolioData = {
     username: 'Gaurav-Khaladkar',
     profileUrl: 'https://github.com/Gaurav-Khaladkar',
     stats: {
-      publicRepos: 18,
+      publicRepos: 22,
       totalContributions: '450+',
-      starsReceived: 24,
+      starsReceived: 6,
       followers: 12
     },
     pinnedRepos: [
       {
         name: 'java-devops-enterprise-cicd',
-        description: 'Jenkins declarative pipeline with SonarQube quality gates, Trivy scans, Docker, Helm and AWS EKS via Terraform.',
+        description: 'Enterprise Java 17 service with 13-stage Jenkins CI/CD, SonarQube, Trivy, Terraform AWS EKS, Helm 3 & Prometheus.',
         language: 'Java / HCL',
-        stars: 14,
-        forks: 4,
-        url: 'https://github.com/Gaurav-Khaladkar',
+        stars: 0,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/java-devops-enterprise-cicd',
         topics: ['jenkins', 'kubernetes', 'terraform', 'aws-eks', 'sonarqube', 'trivy']
       },
       {
-        name: 'aws-cost-optimization-finops',
+        name: 'aws-cost-optimization-automation',
         description: 'Serverless FinOps automation using AWS Lambda (Python/Boto3), EventBridge and Terraform for orphaned EBS cleanup.',
         language: 'Python / HCL',
-        stars: 11,
-        forks: 3,
-        url: 'https://github.com/Gaurav-Khaladkar',
+        stars: 1,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/aws-cost-optimization-automation',
         topics: ['aws-lambda', 'boto3', 'finops', 'eventbridge', 'terraform']
       },
       {
-        name: 'terravoyage-platform',
+        name: 'Terravoyage-tourism-platform',
         description: 'Multi-service booking platform with Java 17 Spring Boot 3 API, React 19, Python FastAPI, PostgreSQL & Docker Compose.',
         language: 'Java / TypeScript',
-        stars: 9,
-        forks: 2,
-        url: 'https://github.com/Gaurav-Khaladkar',
+        stars: 0,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform',
         topics: ['spring-boot-3', 'react-19', 'fastapi', 'docker-compose', 'postgresql']
+      },
+      {
+        name: 'CloudOps-AI-Agent',
+        description: 'Multi-agent CloudOps SRE platform combining AWS CloudWatch, Linux diagnostics, Gemini & ChromaDB RAG.',
+        language: 'Python / FastAPI',
+        stars: 0,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/CloudOps-AI-Agent',
+        topics: ['agentic-ai', 'aws-cloudwatch', 'linux', 'terraform', 'rag']
+      },
+      {
+        name: 'aws-ec2-webserver-deployment',
+        description: 'Automated Nginx web server deployment on AWS EC2 Ubuntu with restricted security groups, SSH & CloudWatch CPU alarms.',
+        language: 'Shell / AWS',
+        stars: 0,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment',
+        topics: ['aws-ec2', 'nginx', 'cloudwatch', 'ubuntu', 'bash']
+      },
+      {
+        name: 'linux-admin-automation-toolkit',
+        description: 'Modular Bash automation scripts for Linux user/group provisioning, permission audits, log cleanup & cron backups.',
+        language: 'Shell / Linux',
+        stars: 0,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit',
+        topics: ['linux', 'bash', 'cron', 'sysadmin', 'automation']
       }
     ] as GitHubRepo[]
   }

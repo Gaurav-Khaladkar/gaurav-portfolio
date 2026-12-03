@@ -27,7 +27,7 @@ export const Certifications: React.FC = () => {
             </span>
           </h2>
           <p className="text-sm sm:text-base text-slate-400 mt-2 max-w-2xl">
-            Certified technical foundations in autonomous AI agents, multi-agent cloud workflows, and Amazon Web Services foundational cloud architectures.
+            Certified technical foundations in Agentic AI workflows alongside production-verified AWS cloud operations, Terraform IaC, Kubernetes, and Linux systems expertise.
           </p>
         </div>
 

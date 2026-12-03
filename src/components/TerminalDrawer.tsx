@@ -66,7 +66,7 @@ export const TerminalDrawer: React.FC<TerminalDrawerProps> = ({
               <div><span className="text-cyan-300 font-mono">projects</span> - View featured platforms</div>
               <div><span className="text-cyan-300 font-mono">experience</span> - View career timeline</div>
               <div><span className="text-cyan-300 font-mono">certs</span> - View certifications</div>
-              <div><span className="text-cyan-300 font-mono">systemctl status sentinelops</span> - SRE status</div>
+              <div><span className="text-cyan-300 font-mono">systemctl status cloudops</span> - CloudOps status</div>
               <div><span className="text-cyan-300 font-mono">uname -a</span> - Kernel and host specs</div>
               <div><span className="text-cyan-300 font-mono">uptime</span> - Server SLA metrics</div>
               <div><span className="text-cyan-300 font-mono">contact</span> - Contact info & phone</div>
@@ -102,11 +102,12 @@ export const TerminalDrawer: React.FC<TerminalDrawerProps> = ({
         response = (
           <div className="text-xs space-y-1.5">
             <p className="text-purple-300 font-semibold">Technical Stack Matrix:</p>
-            <p><span className="text-cyan-300">AWS:</span> EC2, IAM, S3, VPC, CloudWatch, EKS, ECS, Lambda, RDS, Route 53</p>
-            <p><span className="text-indigo-300">DevOps:</span> Docker, Kubernetes, Terraform, Jenkins, Git, CI/CD</p>
-            <p><span className="text-rose-300">Monitoring:</span> Prometheus, Grafana, AWS CloudWatch</p>
-            <p><span className="text-emerald-300">OS:</span> Linux, system administration, troubleshooting, networking</p>
-            <p><span className="text-amber-300">Programming:</span> Core Java, Python, JavaScript</p>
+            <p><span className="text-amber-300">Cloud:</span> AWS (EC2, S3, VPC, IAM, CloudWatch, Lambda, EventBridge, EKS), Serverless &amp; FinOps</p>
+            <p><span className="text-purple-300">IaC:</span> Terraform, AWS Provider Modules, Helm Charts, Kubernetes Manifests</p>
+            <p><span className="text-emerald-300">CI/CD &amp; K8s:</span> Jenkins Declarative, GitHub Actions, Maven, SonarQube, Trivy, Docker, HPA, Ingress, NetPolicy</p>
+            <p><span className="text-rose-300">Observability:</span> Prometheus, Grafana, AWS CloudWatch, Health/Readiness/Liveness Probes, Log Analysis</p>
+            <p><span className="text-cyan-300">Linux &amp; Net:</span> Linux Administration, Server Health Monitoring, Troubleshooting, TCP/IP, DNS, DHCP, Ports</p>
+            <p><span className="text-indigo-300">Code:</span> Python, Boto3, Java, Spring Boot, JavaScript, REST APIs, Git</p>
           </div>
         );
         break;
@@ -156,19 +157,20 @@ export const TerminalDrawer: React.FC<TerminalDrawerProps> = ({
         );
         break;
 
+      case 'systemctl status cloudops':
+      case 'systemctl status cloudops.service':
       case 'systemctl status sentinelops':
-      case 'systemctl status sentinelops.service':
         response = (
           <div className="text-xs font-mono space-y-0.5 text-slate-300">
-            <p>● sentinelops.service - SentinelOps AI Incident Engine Daemon</p>
-            <p>   Loaded: loaded (/etc/systemd/system/sentinelops.service; enabled; preset: enabled)</p>
-            <p className="text-emerald-400 font-bold">   Active: active (running) since Mon 2026-11-16 09:00:00 IST; 12h ago</p>
-            <p>     Docs: https://github.com/Gaurav-Khaladkar/SentinelOps-AI</p>
-            <p> Main PID: 20491 (java)</p>
-            <p>    Tasks: 42 (limit: 4915)</p>
-            <p>   Memory: 256.4M (limit: 1.0G)</p>
-            <p>   CGroup: /system.slice/sentinelops.service</p>
-            <p className="text-cyan-300">Nov 16 21:00:02 node-01 sentinelops[20491]: [INFO] Prometheus scrapers OK. No high-severity SLA breaches detected.</p>
+            <p>● cloudops-agent.service - CloudOps AI &amp; Monitoring Daemon</p>
+            <p>   Loaded: loaded (/etc/systemd/system/cloudops-agent.service; enabled; preset: enabled)</p>
+            <p className="text-emerald-400 font-bold">   Active: active (running) since Mon 2026-11-16 09:00:00 IST; up &amp; healthy</p>
+            <p>     Docs: https://github.com/Gaurav-Khaladkar/CloudOps-AI-Agent</p>
+            <p> Main PID: 20491 (python3)</p>
+            <p>    Tasks: 28 (limit: 4915)</p>
+            <p>   Memory: 198.4M (limit: 1.0G)</p>
+            <p>   CGroup: /system.slice/cloudops-agent.service</p>
+            <p className="text-cyan-300">[INFO] Prometheus, Grafana &amp; AWS CloudWatch probes nominal. No SLA breaches detected.</p>
           </div>
         );
         break;

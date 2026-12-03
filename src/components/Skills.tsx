@@ -43,7 +43,8 @@ export const Skills: React.FC = () => {
     'Containers & Orchestration',
     'Monitoring & Observability',
     'Linux & Networking',
-    'Programming & Scripting'
+    'Programming & Scripting',
+    'Professional Skills'
   ];
 
   // Map icon strings to Lucide components
@@ -73,7 +74,8 @@ export const Skills: React.FC = () => {
       Code2: <Code2 className="w-5 h-5 text-red-400" />,
       TerminalSquare: <TerminalSquare className="w-5 h-5 text-yellow-400" />,
       FileJson: <FileJson className="w-5 h-5 text-emerald-400" />,
-      CheckCircle2: <CheckCircle2 className="w-5 h-5 text-emerald-400" />
+      CheckCircle2: <CheckCircle2 className="w-5 h-5 text-emerald-400" />,
+      Sparkles: <Sparkles className="w-5 h-5 text-amber-400" />
     };
 
     return iconMap[iconName] || <Cpu className="w-5 h-5 text-purple-400" />;

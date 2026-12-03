@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="CloudOps AI Agent Autonomous SRE Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070816"/>
+      <stop offset="55%" stop-color="#11102a"/>
+      <stop offset="100%" stop-color="#03050c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C084FC" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)" rx="16"/>
+  <rect width="800" height="450" fill="url(#grid)" rx="16"/>
+  <rect x="1.5" y="1.5" width="797" height="447" rx="15" fill="none" stroke="#C084FC" stroke-opacity="0.34" stroke-width="1.5"/>
+
+  <rect x="28" y="24" width="380" height="32" rx="8" fill="#170c2e" stroke="#C084FC" stroke-opacity="0.5"/>
+  <circle cx="44" cy="40" r="4" fill="#C084FC"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.7s" repeatCount="indefinite"/></circle>
+  <text x="58" y="45" font-family="monospace" font-size="12.5" font-weight="bold" fill="#FAF5FF">CloudOps AI Agent — Autonomous SRE</text>
+  <text x="772" y="45" font-family="monospace" font-size="11.5" fill="#D8B4FE" text-anchor="end">AGENTIC AI • AWS + LINUX + RAG</text>
+
+  <g stroke="#C084FC" stroke-width="2" stroke-dasharray="5 5" opacity="0.55" fill="none">
+    <path d="M 225,180 L 285,180"/>
+    <path d="M 515,180 L 575,180"/>
+    <path d="M 400,256 L 400,295"/>
+  </g>
+  <circle r="4.5" fill="#C084FC" filter="url(#glow)"><animateMotion dur="2.1s" repeatCount="indefinite" path="M 225,180 L 575,180"/></circle>
+
+  <g transform="translate(30, 112)">
+    <rect width="195" height="136" rx="12" fill="#0d1124" stroke="#FF9900" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="14" y="28" font-family="monospace" font-size="11" fill="#FF9900" font-weight="bold">01. TELEMETRY INGEST</text>
+    <text x="14" y="56" font-family="sans-serif" font-size="14.5" fill="#F8FAFC" font-weight="bold">CloudWatch + Linux</text>
+    <text x="14" y="82" font-family="monospace" font-size="10.5" fill="#94A3B8">Alarms &amp; Host Logs</text>
+    <text x="14" y="104" font-family="monospace" font-size="10.5" fill="#FBBF24">Incident Triage Feed</text>
+  </g>
+
+  <g transform="translate(285, 112)">
+    <rect width="230" height="136" rx="12" fill="#150d2b" stroke="#C084FC" stroke-opacity="0.7" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#C084FC" font-weight="bold">02. MULTI-AGENT RCA</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="14.5" fill="#F8FAFC" font-weight="bold">Gemini + ChromaDB RAG</text>
+    <text x="16" y="82" font-family="monospace" font-size="10.5" fill="#CBD5E1">Runbook Grounding</text>
+    <text x="16" y="104" font-family="monospace" font-size="10.5" fill="#E9D5FF">Automated Root Cause</text>
+  </g>
+
+  <g transform="translate(575, 112)">
+    <rect width="195" height="136" rx="12" fill="#0d1124" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="14" y="28" font-family="monospace" font-size="11" fill="#10B981" font-weight="bold">03. SAFE REMEDIATION</text>
+    <text x="14" y="56" font-family="sans-serif" font-size="14.5" fill="#F8FAFC" font-weight="bold">HITL Safety Gates</text>
+    <text x="14" y="82" font-family="monospace" font-size="10.5" fill="#94A3B8">Blast-Radius Guard</text>
+    <text x="14" y="104" font-family="monospace" font-size="10.5" fill="#34D399">Cloud Workflows Exec</text>
+  </g>
+
+  <g transform="translate(30, 295)">
+    <rect width="740" height="90" rx="12" fill="#0a0f20" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="20" y="30" font-family="monospace" font-size="11.5" fill="#38BDF8" font-weight="bold">ENTERPRISE ARCHITECTURE // PYTHON • FASTAPI • TERRAFORM • ORACLE AGENTIC AI</text>
+    <text x="20" y="58" font-family="sans-serif" font-size="13.5" fill="#E2E8F0">Bridges Linux diagnostics, AWS CloudWatch, and Agentic AI workflows with deterministic human-in-the-loop approval.</text>
+  </g>
+
+  <text x="30" y="426" font-family="monospace" font-size="11" fill="#64748B">github.com/Gaurav-Khaladkar/CloudOps-AI-Agent</text>
+  <text x="770" y="426" font-family="monospace" font-size="11" fill="#C084FC" text-anchor="end">PYTHON • FASTAPI • GEMINI • AWS • TERRAFORM</text>
+</svg>

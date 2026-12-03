@@ -37,7 +37,7 @@ export const Experience: React.FC = () => {
             </span>
           </h2>
           <p className="text-sm sm:text-base text-slate-400 mt-2 max-w-2xl">
-            Verified production experience spanning enterprise Linux systems administration, server monitoring, incident triage, and full-stack software development.
+            2+ years at Matfly Solutions transitioning from Linux System Administration into AWS Cloud Operations, Terraform IaC, CI/CD, and observability, preceded by Software Development at GTL Software.
           </p>
         </div>
 

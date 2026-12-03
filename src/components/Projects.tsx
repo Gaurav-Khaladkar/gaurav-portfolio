@@ -21,7 +21,7 @@ export const Projects: React.FC = () => {
   const [activeArchProject, setActiveArchProject] = useState<ProjectItem | null>(null);
   const [activeVideo, setActiveVideo] = useState<VideoDemoItem | null>(null);
 
-  const categories = ['All', 'DevOps & CI/CD', 'Cloud & FinOps', 'Full-Stack & Cloud'];
+  const categories = ['All', 'DevOps & CI/CD', 'Cloud & FinOps', 'Full-Stack & Cloud', 'Agentic AI & CloudOps'];
 
   const filteredProjects = projects.filter((project) => {
     if (selectedCategory === 'All') return true;
@@ -65,7 +65,7 @@ export const Projects: React.FC = () => {
             </span>
           </h2>
           <p className="text-sm sm:text-base text-slate-400 mt-2 max-w-2xl">
-            Architected cloud reliability platforms, quantity takeoff systems, and mobile software with infrastructure-as-code and modern engineering practices.
+            Architected enterprise CI/CD pipelines on AWS EKS, serverless FinOps automation, multi-service containerized platforms, and Agentic AI CloudOps systems.
           </p>
         </div>
 
@@ -195,21 +195,36 @@ export const Projects: React.FC = () => {
                         <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-800">
                           <span className="text-xs font-mono text-purple-300 flex items-center gap-1.5">
                             <Cpu className="w-3.5 h-3.5 text-cyan-400" />
-                            <span>System Architecture Overview</span>
+                            <span>System Architecture Blueprint</span>
                           </span>
                           <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-950/80 text-emerald-400 border border-emerald-500/30">
                             Verified Design
                           </span>
                         </div>
 
+                        {project.image && (
+                          <div
+                            onClick={() => setActiveArchProject(project)}
+                            className="mb-4 rounded-xl overflow-hidden border border-slate-800/90 bg-[#040812] cursor-pointer group/img relative"
+                            title="Click to inspect interactive architecture topology"
+                          >
+                            <img
+                              src={project.image}
+                              alt={`${project.title} architecture diagram`}
+                              className="w-full h-auto object-cover group-hover/img:scale-[1.02] transition-transform duration-300"
+                              loading="lazy"
+                            />
+                          </div>
+                        )}
+
                         {project.architecture ? (
-                          <div className="space-y-3">
-                            {project.architecture.nodes.map((node, nIdx) => (
+                          <div className="space-y-2.5">
+                            {project.architecture.nodes.slice(0, 4).map((node, nIdx) => (
                               <div
                                 key={node.id}
-                                className="p-3 rounded-xl bg-slate-900/70 border border-slate-800 flex items-center gap-3 hover:border-purple-500/40 transition-colors"
+                                className="p-2.5 rounded-xl bg-slate-900/70 border border-slate-800 flex items-center gap-3 hover:border-purple-500/40 transition-colors"
                               >
-                                <div className="w-7 h-7 rounded-lg bg-purple-950/60 border border-purple-500/30 flex items-center justify-center text-purple-300 text-xs font-mono font-bold">
+                                <div className="w-6 h-6 rounded-lg bg-purple-950/60 border border-purple-500/30 flex items-center justify-center text-purple-300 text-xs font-mono font-bold shrink-0">
                                   {nIdx + 1}
                                 </div>
                                 <div className="flex-1 min-w-0">
@@ -227,13 +242,13 @@ export const Projects: React.FC = () => {
                               onClick={() => setActiveArchProject(project)}
                               className="w-full mt-2 py-2 rounded-xl bg-purple-950/50 hover:bg-purple-900/60 border border-purple-500/30 text-purple-300 text-xs font-mono flex items-center justify-center gap-1.5 cursor-pointer"
                             >
-                              <span>Inspect Interactive Topology Diagram</span>
+                              <span>Inspect Full Topology ({project.architecture.nodes.length} Nodes)</span>
                               <ChevronRight className="w-3.5 h-3.5" />
                             </button>
                           </div>
                         ) : (
                           <div className="p-6 text-center text-xs text-slate-400 font-mono">
-                            Cloud-native microservices architecture with AWS S3 integration.
+                            Cloud-native microservices architecture with AWS infrastructure.
                           </div>
                         )}
                       </div>

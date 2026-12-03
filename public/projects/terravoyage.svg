@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="TerraVoyage Multi-Service Containerized Architecture">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040d18"/>
+      <stop offset="55%" stop-color="#071b26"/>
+      <stop offset="100%" stop-color="#030710"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#10B981" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)" rx="16"/>
+  <rect width="800" height="450" fill="url(#grid)" rx="16"/>
+  <rect x="1.5" y="1.5" width="797" height="447" rx="15" fill="none" stroke="#10B981" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="28" y="24" width="420" height="32" rx="8" fill="#05211a" stroke="#10B981" stroke-opacity="0.5"/>
+  <circle cx="44" cy="40" r="4" fill="#10B981"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+  <text x="58" y="45" font-family="monospace" font-size="12.5" font-weight="bold" fill="#ECFDF5">TerraVoyage — Tourism &amp; Expedition Platform</text>
+  <text x="772" y="45" font-family="monospace" font-size="11.5" fill="#5EEAD4" text-anchor="end">DOCKER COMPOSE • MULTI-SERVICE</text>
+
+  <!-- Docker Compose Outer Boundary -->
+  <rect x="28" y="78" width="744" height="320" rx="16" fill="#061420" fill-opacity="0.55" stroke="#38BDF8" stroke-dasharray="8 6" stroke-opacity="0.45" stroke-width="1.6"/>
+  <text x="48" y="102" font-family="monospace" font-size="11.5" font-weight="bold" fill="#38BDF8">DOCKER COMPOSE ORCHESTRATED NETWORK</text>
+
+  <!-- Connectors -->
+  <g stroke="#10B981" stroke-width="2" stroke-dasharray="5 5" opacity="0.6" fill="none">
+    <path d="M 225,186 L 285,186"/>
+    <path d="M 515,186 L 565,186"/>
+    <path d="M 400,256 L 400,290"/>
+    <path d="M 660,256 L 660,290"/>
+  </g>
+  <circle r="4.5" fill="#5EEAD4" filter="url(#glow)"><animateMotion dur="2s" repeatCount="indefinite" path="M 225,186 L 565,186"/></circle>
+
+  <!-- React 19 Frontend -->
+  <g transform="translate(48, 122)">
+    <rect width="177" height="134" rx="12" fill="#0a1628" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="14" y="28" font-family="monospace" font-size="11" fill="#38BDF8" font-weight="bold">CLIENT UI</text>
+    <text x="14" y="56" font-family="sans-serif" font-size="15" fill="#F8FAFC" font-weight="bold">React 19 SPA</text>
+    <text x="14" y="82" font-family="monospace" font-size="10.5" fill="#94A3B8">HTTPS REST Calls</text>
+    <text x="14" y="104" font-family="monospace" font-size="10.5" fill="#BAE6FD">Dynamic Booking UI</text>
+  </g>
+
+  <!-- Spring Boot 3 API -->
+  <g transform="translate(285, 122)">
+    <rect width="230" height="134" rx="12" fill="#071e1a" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.8"/>
+    <text x="16" y="28" font-family="monospace" font-size="11" fill="#34D399" font-weight="bold">CORE API SERVICE</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="15" fill="#F8FAFC" font-weight="bold">Java 17 / Spring Boot 3</text>
+    <text x="16" y="82" font-family="monospace" font-size="10.5" fill="#CBD5E1">Spring Security + JWT RBAC</text>
+    <text x="16" y="104" font-family="monospace" font-size="10.5" fill="#6EE7B7">Swagger / OpenAPI 3 Docs</text>
+  </g>
+
+  <!-- Python FastAPI -->
+  <g transform="translate(565, 122)">
+    <rect width="187" height="134" rx="12" fill="#0a1628" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="14" y="28" font-family="monospace" font-size="11" fill="#C084FC" font-weight="bold">MICROSERVICE</text>
+    <text x="14" y="56" font-family="sans-serif" font-size="15" fill="#F8FAFC" font-weight="bold">Python FastAPI</text>
+    <text x="14" y="82" font-family="monospace" font-size="10.5" fill="#94A3B8">High-Speed Service</text>
+    <text x="14" y="104" font-family="monospace" font-size="10.5" fill="#E9D5FF">Expedition Insights</text>
+  </g>
+
+  <!-- PostgreSQL Persistence -->
+  <g transform="translate(285, 290)">
+    <rect width="467" height="88" rx="12" fill="#091324" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="18" y="30" font-family="monospace" font-size="11.5" fill="#A5B4FC" font-weight="bold">PERSISTENCE LAYER // POSTGRESQL CONTAINER</text>
+    <text x="18" y="56" font-family="sans-serif" font-size="13.5" fill="#E2E8F0" font-weight="bold">Relational Bookings, Roles &amp; Persistent Docker Volumes</text>
+  </g>
+
+  <g transform="translate(48, 290)">
+    <rect width="206" height="88" rx="12" fill="#091324" stroke="#F43F5E" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="16" y="30" font-family="monospace" font-size="11" fill="#FB7185" font-weight="bold">SECURITY &amp; DOCS</text>
+    <text x="16" y="56" font-family="sans-serif" font-size="13" fill="#E2E8F0" font-weight="bold">JWT RBAC &amp; Swagger</text>
+  </g>
+
+  <text x="30" y="426" font-family="monospace" font-size="11" fill="#64748B">github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform</text>
+  <text x="770" y="426" font-family="monospace" font-size="11" fill="#10B981" text-anchor="end">SPRING BOOT 3 • REACT 19 • FASTAPI • PG</text>
+</svg>
