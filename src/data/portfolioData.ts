@@ -136,7 +136,7 @@ export const portfolioData = {
     name: 'Gaurav Khaladkar',
     firstName: 'Gaurav',
     lastName: 'Khaladkar',
-    headline: 'Cloud Engineer | Cloud & DevOps | AWS | Docker | Terraform | CI/CD | Prometheus & Grafana | Java & Python',
+    headline: 'Cloud Engineer | AWS, Linux, Terraform, Docker & Kubernetes | CI/CD (Jenkins), Prometheus & Grafana | Agentic AI & RAG',
     typingHeadlines: [
       'Cloud Engineer @ Matfly Solutions',
       'AWS & Cloud Infrastructure Specialist',
@@ -224,11 +224,11 @@ export const portfolioData = {
       type: 'Full-time',
       location: 'Pune, Maharashtra',
       description:
-        'Transitioned from Linux system administration into cloud operations, engineering scalable AWS cloud infrastructure, declarative Terraform configurations, and automated CI/CD deployment pipelines.',
+        'Manage AWS cloud infrastructure, Linux server operations, observability, and automation to maintain reliable, performant cloud workloads.',
       responsibilities: [
-        'Transitioned from Linux system administration into cloud operations, working with AWS services including EC2, IAM, S3, VPC and CloudWatch.',
-        'Worked with Terraform for infrastructure as code, Docker for containerisation and CI/CD pipelines for automated delivery.',
-        'Used Prometheus, Grafana and AWS CloudWatch for monitoring and alerting on cloud and server infrastructure.',
+        'Provision and administer core AWS services across compute, storage, networking, and access control (EC2, IAM, S3, VPC, and CloudWatch).',
+        'Codify infrastructure workflows with Terraform (IaC), containerize workloads with Docker, and maintain CI/CD pipelines for automated delivery.',
+        'Monitor cloud and server health, resource usage, and alerts via Prometheus, Grafana, and AWS CloudWatch.',
         'Engineered Jenkins declarative pipelines and GitHub Actions workflows with SonarQube quality gates and Trivy vulnerability scanning.'
       ],
       skills: [
@@ -289,14 +289,13 @@ export const portfolioData = {
       type: 'Full-time',
       location: 'Pune, Maharashtra',
       description:
-        'Developed dynamic frontend interfaces and backend API integrations across HTTP/HTTPS, participating in cross-functional Agile sprint cycles and team troubleshooting.',
+        'Built a full-stack web-based Tourism Management System using Java (Spring, Hibernate), MySQL, and Bootstrap.',
       responsibilities: [
-        'Integrated REST APIs into frontend interfaces over HTTP/HTTPS, consuming backend data services, rendering dynamic content and handling API errors.',
-        'Worked in a cross-functional Agile team: joined sprint cycles, discussed requirements and solutions, and coordinated with team members to deliver on schedule.',
-        'Troubleshot UI and API integration issues with the team, identifying root causes and applying fixes.',
-        'Documented component functionality, data flows and configuration steps for team reference.'
+        'Implemented back-end business logic and ORM persistence layers with Spring and Hibernate backed by MySQL.',
+        'Developed customer workflows for destination search, travel package browsing, and online bookings.',
+        'Built centralized agency tools for tour management, reservation tracking, and operations with a responsive Bootstrap UI.'
       ],
-      skills: ['REST APIs', 'HTTP/HTTPS', 'JavaScript', 'Agile / Scrum', 'Git', 'System Documentation'],
+      skills: ['Java', 'Spring', 'Hibernate', 'MySQL', 'Bootstrap', 'Git'],
       isCurrent: false
     }
   ] as ExperienceItem[],
@@ -357,7 +356,7 @@ export const portfolioData = {
     { name: 'Communication & Teamwork', icon: 'Share2', category: 'Professional Skills', level: 'Core Production', description: 'Cross-functional Agile collaboration & L2/L3 team coordination' },
     { name: 'Problem Solving & RCA', icon: 'Wrench', category: 'Professional Skills', level: 'Core Production', highlight: true, description: 'First-level incident diagnostics, root-cause isolation & resolution' },
     { name: 'Runbooks & Documentation', icon: 'FileCode2', category: 'Professional Skills', level: 'Core Production', description: 'SOPs, ITIL change management, data flows & configuration specs' },
-    { name: 'Adaptability', icon: 'Sparkles', category: 'Professional Skills', level: 'Core Production', description: 'Transitioned from software dev & Linux admin into AWS CloudOps' }
+    { name: 'Adaptability', icon: 'Sparkles', category: 'Professional Skills', level: 'Core Production', description: 'Cross-functional delivery across software engineering, Linux administration, and AWS CloudOps' }
   ] as SkillItem[],
 
   projects: [
@@ -591,13 +590,26 @@ export const portfolioData = {
       issuer: 'Oracle University',
       issueDate: 'October 2026',
       validUntil: 'October 2028',
-      credentialId: 'OCI-AGNT-2026-GK9527',
-      credentialUrl: 'https://catalog-education.oracle.com',
+      credentialId: '103384131AAI26OFA',
+      credentialUrl: 'https://catalog-education.oracle.com/ords/certview/sharebadge?id=165B8A4A69C27924BF297B2B6DD03C7352EFC171EFA3BC8A48748C436241C023',
       status: 'Verified',
       badgeColor: '#c74634',
       skills: ['Agentic AI', 'Autonomous Agents', 'LLM Infrastructure', 'Intelligent Workflows'],
       description:
         'Official Oracle certification validating core foundations in Agentic AI architectures, autonomous AI agents, multi-agent coordination frameworks, and intelligent workflow automation.'
+    },
+    {
+      id: 'forage-accenture-nordics',
+      name: 'Accenture Nordics - Developer Job Simulation',
+      issuer: 'Forage',
+      issueDate: 'December 2023',
+      credentialId: 'LDMcP8HASyCAJAB4a',
+      credentialUrl: 'https://lnkd.in/de7Wv5dU',
+      status: 'Verified',
+      badgeColor: '#a855f7',
+      skills: ['Machine Learning', 'Python'],
+      description:
+        'Completed Accenture Nordics developer simulation covering software engineering, Python, and machine learning problem solving.'
     }
   ] as CertificationItem[],
 
@@ -608,7 +620,7 @@ export const portfolioData = {
       category: 'Career Milestone • Matfly Solutions',
       metric: '2+ Yrs Tenure',
       description:
-        'Transitioned from Linux System Administrator (Aug 2024 – Jul 2025) into AWS Cloud Operations (Aug 2025 – Present), managing EC2, IAM, S3, VPC, CloudWatch, Terraform IaC, Docker, CI/CD, and Prometheus/Grafana.'
+        'Progressed from Linux System Administrator (Aug 2024 – Jul 2025) to Cloud Engineer (Aug 2025 – Present), managing EC2, IAM, S3, VPC, CloudWatch, Terraform IaC, Docker, CI/CD, and Prometheus/Grafana.'
     },
     {
       id: 'devsecops-13-stage',
@@ -631,10 +643,10 @@ export const portfolioData = {
     {
       id: 'github-open-source-badges',
       title: '4 Official GitHub Profile Achievements',
-      category: 'Open Source • 22 Public Repos',
+      category: 'Open Source • 15 Public Repos',
       metric: '4 Badges Active',
       description:
-        'Unlocked Pull Shark, Pair Extraordinaire, Quickdraw, and YOLO on @Gaurav-Khaladkar across 22 public CloudOps, DevOps, Linux automation, Agentic AI, and full-stack repositories.',
+        'Unlocked Pull Shark, Pair Extraordinaire, Quickdraw, and YOLO on @Gaurav-Khaladkar across 15 public CloudOps, DevOps, Linux automation, Agentic AI, and portfolio repositories.',
       url: 'https://github.com/Gaurav-Khaladkar?tab=achievements'
     }
   ] as AchievementItem[],
@@ -684,10 +696,10 @@ export const portfolioData = {
     username: 'Gaurav-Khaladkar',
     profileUrl: 'https://github.com/Gaurav-Khaladkar',
     stats: {
-      publicRepos: 22,
-      totalContributions: '450+',
-      starsReceived: 6,
-      followers: 12
+      publicRepos: 15,
+      totalContributions: '236+',
+      starsReceived: 3,
+      followers: 0
     },
     pinnedRepos: [
       {
@@ -709,15 +721,6 @@ export const portfolioData = {
         topics: ['aws-lambda', 'boto3', 'finops', 'eventbridge', 'terraform']
       },
       {
-        name: 'Terravoyage-tourism-platform',
-        description: 'Multi-service booking platform with Java 17 Spring Boot 3 API, React 19, Python FastAPI, PostgreSQL & Docker Compose.',
-        language: 'Java / TypeScript',
-        stars: 0,
-        forks: 0,
-        url: 'https://github.com/Gaurav-Khaladkar/Terravoyage-tourism-platform',
-        topics: ['spring-boot-3', 'react-19', 'fastapi', 'docker-compose', 'postgresql']
-      },
-      {
         name: 'CloudOps-AI-Agent',
         description: 'Multi-agent CloudOps SRE platform combining AWS CloudWatch, Linux diagnostics, Gemini & ChromaDB RAG.',
         language: 'Python / FastAPI',
@@ -727,22 +730,31 @@ export const portfolioData = {
         topics: ['agentic-ai', 'aws-cloudwatch', 'linux', 'terraform', 'rag']
       },
       {
-        name: 'aws-ec2-webserver-deployment',
-        description: 'Automated Nginx web server deployment on AWS EC2 Ubuntu with restricted security groups, SSH & CloudWatch CPU alarms.',
-        language: 'Shell / AWS',
-        stars: 0,
-        forks: 0,
-        url: 'https://github.com/Gaurav-Khaladkar/aws-ec2-webserver-deployment',
-        topics: ['aws-ec2', 'nginx', 'cloudwatch', 'ubuntu', 'bash']
-      },
-      {
         name: 'linux-admin-automation-toolkit',
-        description: 'Modular Bash automation scripts for Linux user/group provisioning, permission audits, log cleanup & cron backups.',
+        description: 'Modular Bash automation scripts for Linux user/group provisioning, CIS permission audits, log cleanup & cron backups.',
         language: 'Shell / Linux',
         stars: 0,
         forks: 0,
         url: 'https://github.com/Gaurav-Khaladkar/linux-admin-automation-toolkit',
         topics: ['linux', 'bash', 'cron', 'sysadmin', 'automation']
+      },
+      {
+        name: 'gaurav-portfolio',
+        description: 'Interactive Cloud & DevOps portfolio with CLI drawer, architecture storyboards, and verified 1-page ATS resume.',
+        language: 'TypeScript',
+        stars: 0,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/gaurav-portfolio',
+        topics: ['portfolio', 'cloud-engineer', 'devops', 'typescript', 'react']
+      },
+      {
+        name: 'gaurav-khaladkar',
+        description: 'GitHub Profile README & CloudOps visual architecture showcase aligned with AWS, Terraform, Docker & Kubernetes.',
+        language: 'Markdown / SVG',
+        stars: 1,
+        forks: 0,
+        url: 'https://github.com/Gaurav-Khaladkar/gaurav-khaladkar',
+        topics: ['profile-readme', 'cloud-engineer', 'devops', 'aws', 'kubernetes']
       }
     ] as GitHubRepo[]
   }

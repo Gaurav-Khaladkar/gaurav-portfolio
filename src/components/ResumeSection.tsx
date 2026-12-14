@@ -41,7 +41,7 @@ export const ResumeSection: React.FC<ResumeSectionProps> = ({ onOpenResumeModal 
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs font-mono text-slate-400">
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400" />
-                  Format: PDF (54.5 KB)
+                  Format: 1-Page ATS PDF
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1.5">

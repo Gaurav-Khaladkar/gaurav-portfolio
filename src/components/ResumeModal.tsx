@@ -24,7 +24,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <div>
               <div className="text-[11px] font-mono text-cyan-400 uppercase tracking-wider flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>Verified PDF Document · 54.5 KB</span>
+                <span>Verified PDF Document · 1-Page ATS</span>
               </div>
               <h3 className="text-base sm:text-xl font-bold text-white">
                 Gaurav Khaladkar — Cloud & DevOps Engineer Resume
